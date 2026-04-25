@@ -59,8 +59,16 @@ st.sidebar.metric("📊 当前展示评论数", len(filtered_df))
 st.sidebar.metric("⭐ 平均评分", round(filtered_df['rating_num'].mean(), 2))
 st.sidebar.metric("😞 差评数量", len(filtered_df[filtered_df['sentiment'] == '差评']))
 
+st.sidebar.markdown("---")
+st.sidebar.subheader("🤖 AI 分析总结")
+st.sidebar.markdown("""
+- **电池/续航**是用户最大痛点（13.3%）
+- **中端价格段**差评率反而最高（8.57%）
+- **Dyazo品牌**风险最高（差评率19%）
+""")
+
 # --- 主区域：Tab ---
-tab1, tab2, tab3 = st.tabs(["📈 核心数据概览", "🔍 差评深度分析", "⚠️ 品牌风险评估"])
+tab1, tab2, tab3, tab4 = st.tabs(["📈 核心数据概览", "🔍 差评深度分析", "⚠️ 品牌风险评估", "💰 价格段分析"])
 
 with tab1:
     st.header("整体评价分布")
@@ -109,6 +117,31 @@ with tab3:
     
     styled_df = brand_risk.style.map(highlight_high_risk, subset=['差评率%'])
     st.dataframe(styled_df, use_container_width=True)
+
+with tab4:
+    st.header("价格段与用户满意度")
+    st.caption("按业务逻辑分段，分析不同价位的平均评分")
+    
+    # 价格分段
+    df['price_segment_v2'] = pd.cut(
+        df['actual_price_num'],
+        bins=[0, 500, 1500, 3000, 5000, float('inf')],
+        labels=['超低价(<₹500)', '低价(₹500-1500)', '中端(₹1500-3000)', '中高端(₹3000-5000)', '高端(>₹5000)']
+    )
+    
+    price_stats = df.groupby('price_segment_v2', observed=True).agg(
+        商品数量=('name', 'count'),
+        平均评分=('rating_num', 'mean')
+    ).round(2)
+    
+    st.dataframe(price_stats, use_container_width=True)
+    
+    st.subheader("核心洞察")
+    st.markdown("""
+    - **₹1500-5000 是“满意度洼地”**：中端/中高端产品的平均评分最低，用户期望与实际体验落差最大
+    - **超低价走量可行**：<₹500 的产品评分较高（4.52），用户预期低容易超预期
+    - **高端品牌溢价**：>₹5000 评分回升至 4.51，品牌力开始起作用
+    """)
 
 st.markdown("---")
 st.markdown("👨‍💻 该Demo为AI产品经理求职作品集的一部分，展示数据洞察与产品化能力。")
