@@ -4,7 +4,7 @@
 
 [![Streamlit Demo](https://img.shields.io/badge/🚀_在线演示-Streamlit-FF4B4B?style=flat-square)](https://ecommerce-ai-analysis-zdgongzuojiayou.streamlit.app/)
 [![AI Assistant](https://img.shields.io/badge/🤖_AI选品助手-Notion作品集-1677FF?style=flat-square)](https://app.notion.com/p/AI-35087ec1304b80ef838fc997f4370d01?source=copy_link)
-[![GitHub](https://img.shields.io/badge/📦_GitHub-仓库-181717?style=flat-square&logo=github)](https://github.com/c-C163/ecommerce-ai-analysis)
+[![AI Assistant](https://img.shields.io/badge/🤖_前端演示-GitHubPages-1677FF?style=flat-square)](https://github.com/c-C163/ai-product-selection)
 
 ---
 
@@ -39,10 +39,12 @@
 
 ### 1. Streamlit 交互演示
 在线体验完整的选品分析流程：
+
 👉 **[https://ecommerce-ai-analysis-zdgongzuojiayou.streamlit.app/](https://ecommerce-ai-analysis-zdgongzuojiayou.streamlit.app/)**
 
-### 2. AI 选品助手（对话式）
+### 2. AI 选品助手前端交互
 通过自然语言与 AI 对话，完成选品决策：
+
 👉 **[https://c-c163.github.io/ai-product-selection/](https://c-c163.github.io/ai-product-selection/)**
 
 ### 3. 源码仓库
@@ -124,8 +126,8 @@ streamlit run app.py
 
 - 🎯 目标岗位：深圳 · AI 产品经理（跨境电商方向）
 - 💼 擅长领域：AI 产品方案设计、数据驱动决策、跨境电商运营
-- 📧 联系方式：[你的邮箱]
-- 💼 LinkedIn / 个人主页：[你的链接]
+- 📧 联系方式：[18187425341@163.com]
+  
 
 ---
 
