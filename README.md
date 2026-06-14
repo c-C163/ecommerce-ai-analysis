@@ -3,7 +3,7 @@
 > **一句话价值主张：** 帮助亚马逊中小卖家在 **30 分钟内**完成一个选品赛道的完整评估，**降低 60%** 的选品失败损失。
 
 [![Streamlit Demo](https://img.shields.io/badge/🚀_在线演示-Streamlit-FF4B4B?style=flat-square)](https://ecommerce-ai-analysis-zdgongzuojiayou.streamlit.app/)
-[![AI Assistant](https://img.shields.io/badge/🤖_AI选品助手-通义千问/Dify-1677FF?style=flat-square)](https://c-c163.github.io/ai-product-selection/)
+[![AI Assistant](https://img.shields.io/badge/🤖_AI选品助手-Notion作品集-1677FF?style=flat-square)](https://app.notion.com/p/AI-35087ec1304b80ef838fc997f4370d01?source=copy_link)
 [![GitHub](https://img.shields.io/badge/📦_GitHub-仓库-181717?style=flat-square&logo=github)](https://github.com/c-C163/ecommerce-ai-analysis)
 
 ---
